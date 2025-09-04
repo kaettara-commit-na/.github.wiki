@@ -99,8 +99,6 @@ Gitの使い方や、用途別のコマンド説明を見たい方は、専用�
 ---
 
 ## 脚注
-### 注釈
-
 ### 出典
 [【Git】一覧 #コマンド](https://qiita.com/sunstripe2011/items/0b611f6e8a480024dd33)<br>
 [Gitコマンド一覧](https://zenn.dev/zmb/articles/054ba4189244a5)
