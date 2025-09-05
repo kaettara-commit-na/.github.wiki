@@ -17,18 +17,9 @@ Gitの使い方や、用途別のコマンド説明を見たい方は、専用�
 ## もくじ
 <details>
 <summary>展開する</summary>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a/#>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート/#a>git add</a>
+<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-add-ファイル名ファイル名をステージングする>git add</a>
+<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-branchブランチを管理する>git branch</a>
+<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-blame-ファイル名ファイルの各行の最終変更者を表示する>git blame</a>
 </details>
 
 <br>
@@ -37,14 +28,14 @@ Gitの使い方や、用途別のコマンド説明を見たい方は、専用�
 
 # A
 
-## **`git add [ファイル名]`**：[ファイル名]を[ステージング](【Git】ステージングとは)する。
+## **`git add [ファイル名]`**：[ファイル名]をステージング【Git】ステージングとはする。
 　※ 複数ファイルを選択する際はスペース区切りで入力する。例：`git add img1.png code.html abc.css`<br>
-　※ [ワイルドカード](ワイルドカードとは)入力も可能。
+　※ ワイルドカード入力も可能。
 
 ### 基本的なオプション
 - **`-A`（`--all`）**：全ての変更（追加・変更・削除）をステージングする。
-- **`-u`（`--update`）**：[追跡中のファイル](【Git】ファイルの追跡とは)の変更をステージングする。新規は対象外。
-- **`.`**：[カレントディレクトリ](カレントディレクトリとは)以下の変更をステージングする。
+- **`-u`（`--update`）**：追跡中のファイルの変更をステージングする。新規は対象外。
+- **`.`**：カレントディレクトリ以下の変更をステージングする。
 - **`-n`（`--dry-run`）**：実際には追加せず、何が追加されるか確認だけする。
 - **`-N`（`--intent-to-add`）**：新規ファイルを追加予定としてステージングする。
 
@@ -54,7 +45,7 @@ Gitの使い方や、用途別のコマンド説明を見たい方は、専用�
 - **`-e`（`--edit`）**：エディタでパッチを編集してステージングする。
 
 ### ファイル処理オプション
-- **`-f`（`--force`）**：[`.gitignore`](【Git】.gitignoreとは)されてるファイルも強制的に追加する。
+- **`-f`（`--force`）**：`.gitignore`されてるファイルも強制的に追加する。
 - **`--ignore-removal`**：削除されたファイルを無視する。
 - **`--ignore-missing`**：存在しないファイルを無視する。
 - **`--no-ignore-removal`**：削除されたファイルも含める。
