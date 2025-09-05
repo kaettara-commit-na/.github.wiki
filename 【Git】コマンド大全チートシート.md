@@ -17,9 +17,9 @@ Gitの使い方や、用途別のコマンド説明を見たい方は、専用�
 ## もくじ
 <details>
 <summary>展開する</summary>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-add-ファイル名ファイル名をステージングする>git add</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-branchブランチを管理する>git branch</a>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-blame-ファイル名ファイルの各行の最終変更者を表示する>git blame</a>
+<p>・A　</p><a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-add-ファイル名ファイル名をステージングする>git add</a><br>
+<p>・B　</p><a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-branchブランチを管理する>git branch</a><br>
+<p>・ 　</p><a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-blame-ファイル名ファイルの各行の最終変更者を表示する>git blame</a><br>
 </details>
 
 <br>
