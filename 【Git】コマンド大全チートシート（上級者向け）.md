@@ -30,9 +30,9 @@ Git初心者の方や、用途別にコマンドの説明を見たい方は、�
 ## もくじ
 <details>
 <summary>展開する</summary>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-add>git add</a><br>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-branchブランチを管理する>git branch</a><br>
-<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート#git-blame-ファイル名ファイルの各行の最終変更者を表示する>git blame</a><br>
+<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート（上級者向け）#git-add>git add</a><br>
+<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート（上級者向け）#git-bisect>git bisect</a><br>
+<a href=https://github.com/kaettara-commit-na/.github/wiki/【Git】コマンド大全チートシート（上級者向け）#git-blame>git blame</a><br>
 </details>
 
 <br>
