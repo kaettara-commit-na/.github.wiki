@@ -216,7 +216,7 @@ Git初心者の方や、用途別にコマンドの説明を見たい方は、�
 
 ## 脚注
 ### 出典
-[Gitコマンド一覧｜@ZennMonsterBag](https://zenn.dev/zmb/articles/054ba4189244a5)
+[Gitコマンド一覧｜@ZennMonsterBag](https://zenn.dev/zmb/articles/054ba4189244a5)<br>
 [【Git】一覧｜@sunstripe2011](https://qiita.com/sunstripe2011/items/0b611f6e8a480024dd33#p)
 
 
