@@ -1,7 +1,13 @@
 # はじめに
 このページでは、Linux系の基本的なコマンド操作について解説します。
 
-> [１．ファイル・ディレクトリ操作](https://github.com/kaettara-commit-na/.github/wiki/Linuxの基本操作/１．ファイル・ディレクトリ操作)
+> ## もくじ
+> [１．ファイル・ディレクトリ操作](https://github.com/kaettara-commit-na/.github/wiki/Linuxの基本操作#１．ファイル・ディレクトリ操作)<br>
+> [２．ファイルの中身確認・編集](https://github.com/kaettara-commit-na/.github/wiki/Linuxの基本操作#２．ファイルの中身確認、編集)<br>
+> [３．ユーザー・権限関連](https://github.com/kaettara-commit-na/.github/wiki/Linuxの基本操作#３．ユーザー・権限関連)<br>
+> [４．プロセス管理](https://github.com/kaettara-commit-na/.github/wiki/Linuxの基本操作#４．プロセス管理)<br>
+> [５．パッケージ管理](https://github.com/kaettara-commit-na/.github/wiki/Linuxの基本操作#５．パッケージ管理)<br>
+> [６．ネットワーク](https://github.com/kaettara-commit-na/.github/wiki/Linuxの基本操作#６．ネットワーク)
 
 <br>
 
