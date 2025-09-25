@@ -159,3 +159,117 @@ chmod 755 script.sh
 <br>
 
 # ４．プロセス管理
+### `ps aux`：動いているプロセスを一覧表示
+今動いているプロセスの詳細を1回だけ覧表示します。
+```bash
+ps aux
+```
+
+<br>
+
+### `top`：動いてるプロセスをリアルタイム表示
+今動いているプロセスの詳細をリアルタイムで表示し続けます。`q`キーで終了します。
+```bash
+top
+```
+
+<br>
+
+### `kill`：プロセスを終了
+今動いているプロセスを終了する。
+```bash
+kill プロセスID
+```
+
+<br>
+
+---
+
+<br>
+
+# ５．パッケージ管理
+パッケージ管理は、ディストリビューションによってコマンドが違います。
+
+## Debian/Ubuntu系：`apt` `apt-get`
+### アップデート
+```bash
+sudo apt update      # 情報更新
+sudo apt upgrade     # 本体更新
+```
+
+### インストール
+```bash
+sudo apt install パッケージ名
+```
+
+### アンインストール
+```bash
+sudo apt remove パッケージ名
+```
+
+<br>
+
+## RedHat系：`yum` `dnf`
+### アップデート
+```bash
+sudo dnf makecache     # 情報更新
+sudo dnf upgrade       # 本体更新
+```
+
+### インストール
+```bash
+sudo dnf install パッケージ名
+```
+
+### アンインストール
+```bash
+sudo dnf remove パッケージ名
+```
+
+<br>
+
+## Arch Linux系：`pacman`
+### アップデート
+```bash
+sudo pacman -Sy      # 情報更新
+sudo pacman -Syu     # 情報更新 + 本体更新
+```
+
+### インストール
+```bash
+sudo pacman -S パッケージ名
+```
+
+### アンインストール
+```bash
+sudo pacman -R パッケージ名
+```
+
+<br>
+
+---
+
+<br>
+
+# ６．ネットワーク
+### IP確認
+```bash
+ip addr
+```
+
+<br>
+
+### ネットワーク接続確認
+```bash
+ping URL
+ping google.com     # googleとの接続確認
+```
+
+<br>
+
+---
+
+<br>
+# 脚注
+最終更新日：2025/09/25
+更新者：ryuta-iguchi
