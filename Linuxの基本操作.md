@@ -271,5 +271,5 @@ ping google.com     # googleとの接続確認
 
 <br>
 # 脚注
-最終更新日：2025/09/25
+最終更新日：2025/09/25<br>
 更新者：ryuta-iguchi
