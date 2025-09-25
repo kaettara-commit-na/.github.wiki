@@ -1,6 +1,8 @@
 # はじめに
 このページでは、Linux系の基本的なコマンド操作について解説します。
 
+> [１．ファイル・ディレクトリ操作](https://github.com/kaettara-commit-na/.github/wiki/Linuxの基本操作/１．ファイル・ディレクトリ操作)
+
 <br>
 
 ---
