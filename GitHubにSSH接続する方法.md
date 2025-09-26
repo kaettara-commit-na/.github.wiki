@@ -85,6 +85,8 @@ cat ~/.ssh/id_ed25519.pub
 
 <img alt="image" src="https://github.com/user-attachments/assets/de7de596-8be1-490c-859a-ed64bd147cc4" />　
 
+<br>
+
 GitHubにアクセスし、右上の自身のアイコンをクリックし、その中の「Settings」を押し、次に「SSH and GPG keys」をクリックします。
 
 <img width="293" height="490" alt="image" src="https://github.com/user-attachments/assets/e32da232-8fc4-49b0-91f0-9b686623e5ff" />
