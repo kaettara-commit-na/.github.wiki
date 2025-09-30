@@ -83,10 +83,39 @@ cat ~/.ssh/id_ed25519.pub
 # ３．公開鍵をサービス（GitHub）に登録する
 先ほどコピーした公開鍵を、各種サービスで公開鍵登録すればSSH接続が可能になります。ここではGitHubを例にして解説していきます。
 
-<img alt="image" src="https://github.com/user-attachments/assets/de7de596-8be1-490c-859a-ed64bd147cc4" />　
+> <img alt="image" src="https://github.com/user-attachments/assets/de7de596-8be1-490c-859a-ed64bd147cc4" />　
 
 <br>
 
 GitHubにアクセスし、右上の自身のアイコンをクリックし、その中の「Settings」を押し、次に「SSH and GPG keys」をクリックします。
 
-<img width="293" height="490" alt="image" src="https://github.com/user-attachments/assets/e32da232-8fc4-49b0-91f0-9b686623e5ff" />
+> <img width="293" height="490" alt="image" src="https://github.com/user-attachments/assets/e32da232-8fc4-49b0-91f0-9b686623e5ff" />
+
+「New SSH Key」を押します。
+
+> <img width="938" height="104" alt="image" src="https://github.com/user-attachments/assets/e3793da7-9130-4529-a659-4bfd5df2f836" />
+
+次の項目を入力します。
+- Title: 自由に入力できます。PC名や用途を書く事が一般的です。例「Windows11-PC」「会社用PC」
+- Key type: 「Authentication Key」
+- Key: 先ほどコピーした公開鍵を全て張り付ける。
+
+入力し終わったら、「Add SSH key」をクリックします。
+
+> <img width="900" alt="image" src="https://github.com/user-attachments/assets/adbaf536-6385-4a10-a919-ac9338b9d86f" />
+
+自身のパソコンのターミナルに戻り、以下のコマンドを実行します。
+```
+ssh -T git@github.com
+```
+「Hi ○○! You've successfully authenticated...」と表示されれば、接続が完了しています。
+
+> [!IMPORTANT]
+> GitHubに初めて登録した場合、次のような確認が表示されます。
+> ```
+> The authenticity of host 'github.com (20.27.177.113)' can't be established.
+> ED25519 key fingerprint is SHA256:+XXXXXXXXXXxxxxxx/XXXXXXXXXXxxxxxxxxx.
+> This key is not known by any other names.
+> Are you sure you want to continue connecting (yes/no/[fingerprint])?
+> ```
+> これは、「github.comを信頼してアクセスしますか？」といった確認です。初回のみ表示されるので、「yes」と入力しましょう。
